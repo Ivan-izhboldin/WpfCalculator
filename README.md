@@ -23,7 +23,7 @@ A stylish, minimalist calculator built with C# and WPF. This project is a comple
 
 1.  Clone the repository:
     ```sh
-    git clone [https://github.com/YOUR_USERNAME/WpfCalculator.git](https://github.com/YOUR_USERNAME/WpfCalculator.git)
+    git clone [https://github.com/Ivan-izhboldin/WpfCalculator.git](https://github.com/Ivan-izhboldin/WpfCalculator.git)
     ```
 2.  Open the solution file (`WpfCalculator.sln`) in Visual Studio.
 3.  Build and run the project (Press F5).
